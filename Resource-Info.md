@@ -1,3 +1,31 @@
+# DamageInfo Struct
+* DamageType (Struct)
+* Damage (Float)
+* DamageMod (Float)
+* DamageScalar (Float)
+* ImpactScalar (Float)
+* CritChance (Float)
+* CritDamageMod (Float)
+* WeakspotDamageMod (Float)
+* PowerOverride (Int)
+* DifficultyDamageScalar (Float)
+* Owner (Actor)
+* Cause (Actor)
+* Target (Actor)
+* HitLocation
+* ImpactDirection
+* ImpactDirectionTag
+* UnmodifiedDamage  (Float)
+* HealthDelta  (Float)
+* SprayCount (Int)
+* TotalSprayCount (Int)
+* NoImpacts (Bool)
+* SecondaryDamage  (Float)
+* Critical (Bool)
+* AllowsCrits (Bool)
+* WeakSpot (Bool)
+* Resisted (Bool)
+
 # Stat List
 Some of these are unused/unknown what they affect, but the majority should be self explanatory.
 
