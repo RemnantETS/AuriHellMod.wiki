@@ -1,5 +1,7 @@
 # Basic Modding
-To start modding Remnant you need [Kai Helios Asset Editor](https://github.com/kaiheilos/Utilities) this tool will be used very frequently during modding.
+To start modding Remnant you need [Kai Helios Asset Editor](https://github.com/kaiheilos/Utilities) this tool will be used very frequently during modding. For Remnant make sure the versioning is set to **4.22**, although if read errors occur (garbled data) you can try dropping down to **4.19**.<br/>
+![image](https://user-images.githubusercontent.com/71680981/194941786-985a7210-3003-4697-9eaa-7337ca2b0c13.png)
+
 
 ## Extracting
 Inside of Kai Helios select Extract Pak File.<br/>
