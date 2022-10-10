@@ -11,9 +11,13 @@ Navigate to install directory for Steam/Epic and follow path down to Paks folder
 Extract each file separately into a **Base Files** directory starting with pakchunk0 first and then **pakchunk1 inside the content folder created by pakchunk0**.
 
 It is preferred you do not extract inside of the Paks folder itself as this will be messy, use Documents or Desktop inside a Modding Folder, this folder should be treated as **Read Only** and used as a reference to copy paste files over to your current working mod directory.
+
 ## Organizing
 For any new Mod "Projects" created the development process should involve recreating the folder pathing to all editted .uasset .uexp, starting at the top level `Remnant` folder, these folders are vital in order to get the mod properly mounted and able to load in the game.
 So if editting Braided Thorns you will create the path to `ModName\Remnant\Content\World_City\Items\Trinkets\BraidedThorns` and copy over `Trinket_BraidedThorns.uasset` and `Trinket_BraidedThorns.uexp` to that folder.
+
+## Editting
+
 
 ## Re-Packaging
 Inside of Kai Helios select Package Folder.<br/>
