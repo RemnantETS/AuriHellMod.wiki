@@ -23,10 +23,10 @@ If you want to edit a trinkets stat type or value, you will need to view the "No
 Keep in mind the most you will be able to do is change header names and edit float values, and you **CANNOT** change function data, so most of what you do will feel sort of like working on preexisting templates that you slightly tweak to suit your own purpose.
 
 <br/>![image](https://user-images.githubusercontent.com/71680981/195317709-c16943b1-c5b4-4da8-87f8-80d9371e3be5.png)<br/>
-### Blue 
-These are header names, these are located inside "Header List" and are referenced by their index number in cells, typical pattern is alphabetical although previously edited files may be out of order.
-### Neon Green
-These are links, these are located inside "Linked Classes" and these are slightly more complicated in that they are made up of usually 2 or 3 rows aka "linkages", a Package, a BlueprintGeneratedClass, and sometimes a Default, when editing the names/paths you must match all 2 or 3 rows or you will get "Waiting for construction" crashes.
+### Property Names
+These are the blue/light blue cells, these are located inside "Header List" and are referenced by their index number in necessary cells, by default the typical organization pattern is alphabetical although previously edited files may be out of order.
+### Linked Class
+These are the neon green cells, these are located inside "Linked Classes" and these are slightly more complicated in that they are made up of usually 2 or 3 rows aka "linkages", a Package, a BlueprintGeneratedClass, and sometimes a Default, when editing the names/paths you must match all 2 or 3 rows or you will get "Waiting for construction" crashes.
 ![LinkedClasses](https://user-images.githubusercontent.com/71680981/195339233-205de125-c240-40e2-be66-e737c0ae6e30.png)
 
 
