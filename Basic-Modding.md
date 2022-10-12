@@ -26,7 +26,7 @@ Keep in mind the most you will be able to do is change header names and edit flo
 ### Property Names
 These are the blue/light blue cells, these are located inside "Header List" and are referenced by their index number in necessary cells, by default the typical organization pattern is alphabetical although previously edited files may be out of order.
 ### Linked Class
-These are the neon green cells, these are located inside "Linked Classes" and these are slightly more complicated in that they are made up of usually 2 or 3 rows aka "linkages", a Package, a BlueprintGeneratedClass, and sometimes a Default, when editing the names/paths you must match all 2 or 3 rows or you will get "Waiting for construction" crashes.
+These are the neon green cells (hovering over gives the negative index of the blueprint row), these are located inside "Linked Classes" and these are slightly more complicated in that they are made up of usually 2 or 3 rows aka "linkages", a Package, a BlueprintGeneratedClass, and sometimes a Default, when editing the names/paths you must match all 2 or 3 rows or you will get "Waiting for construction" crashes.
 ![LinkedClasses](https://user-images.githubusercontent.com/71680981/195339233-205de125-c240-40e2-be66-e737c0ae6e30.png)
 
 
