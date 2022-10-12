@@ -1,0 +1,2 @@
+# Preface
+Advanced Modding utilizes a custom tool made by `Hunted#0130` I will refer to it as the [Hunted Editor](https://github.com/RemnantETS/AuriHellMod/blob/master/Hunted%20Editor/Hunted%20Editor.exe?raw=true)
