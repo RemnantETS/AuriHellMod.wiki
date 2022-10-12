@@ -17,6 +17,17 @@ For any new Mod "Projects" created the development process should involve recrea
 So if editting Braided Thorns you will create the path to `ModName\Remnant\Content\World_City\Items\Trinkets\BraidedThorns` and copy over `Trinket_BraidedThorns.uasset` and `Trinket_BraidedThorns.uexp` to that folder.
 
 ## Editting
+If you want to edit a trinkets stat type or value, you will need to view the "None" Block.
+<br/>![image](https://user-images.githubusercontent.com/71680981/195316761-ec68d293-ba62-4c21-bb61-75f1e84b672e.png)
+<br/>This section holds most if not all of the relevant data you will edit in the **Basic** Modding section.
+Keep in mind the most you will be able to do is change header names and edit float values, and you **CANNOT** change function data, so most of what you do will feel sort of like working on preexisting templates that you slightly tweak to suit your own purpose.
+
+<br/>![image](https://user-images.githubusercontent.com/71680981/195317709-c16943b1-c5b4-4da8-87f8-80d9371e3be5.png)<br/>
+### Blue 
+These are header names, these are located inside "Header List" and are referenced by their index number in cells, typical pattern is alphabetical although previously edited files may be out of order.
+### Neon Green
+These are links, these are located inside "Linked Classes" and these are slightly more complicated in that they are made up of usually 2 or 3 rows aka "linkages", a Package, a BlueprintGeneratedClass, and sometimes a Default, when editing the names/paths you must match all 2 or 3 rows or you will get "Waiting for construction" crashes.
+![LinkedClasses](https://user-images.githubusercontent.com/71680981/195339233-205de125-c240-40e2-be66-e737c0ae6e30.png)
 
 
 ## Re-Packaging
@@ -25,8 +36,3 @@ Inside of Kai Helios select Package Folder.<br/>
 Select the top `Remnant` folder where your mod files are located.
 ![image](https://user-images.githubusercontent.com/71680981/194923636-4821d743-f7cf-4828-9977-b553c40b8d78.png)<br/>
 Next to this folder you will see `500-ModName_P.pak`, this is your packed mod. If all is well with your changes placing the pak inside `Paks/~mods/` and booting the game will load the changes provided your changes are noticeable.
-
-
-
-
-
