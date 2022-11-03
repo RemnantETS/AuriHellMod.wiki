@@ -1,17 +1,32 @@
 # Preface
 Before you begin, you will need to either clone the [Kai Helios Asset Editor](https://github.com/kaiheilos/Utilities) project (you can do this in the AuriHellMod project root via `git clone https://github.com/kaiheilos/Utilities.git`) or download the [.zip](https://github.com/kaiheilos/Utilities/archive/refs/heads/master.zip), extracting the file in the AuriHellMod project root.<br/></br>
 
-The Kai Helios Asset Editor will be used very frequently during modding. For Remnant, make sure the versioning is set to **4.22**, although if read errors occur (garbled data), you can try dropping down to **4.19**.<br/><br/>
+The **Kai Helios Asset Editor** will be used very frequently during modding. For Remnant, make sure the versioning is set to **4.22**, although if read errors occur (garbled data), you can try dropping down to **4.19**.<br/><br/>
 ![image](https://user-images.githubusercontent.com/71680981/194941786-985a7210-3003-4697-9eaa-7337ca2b0c13.png)
 
 ## Extracting
-Inside of Kai Helios select Extract Pak File.<br/>
-![image](https://user-images.githubusercontent.com/71680981/194912987-c5d5e367-1d85-4177-9a7a-fd75cbdbff7d.png)<br/><br/>
-Navigate to install directory for Steam/Epic and follow path down to Paks folder.
-![image](https://user-images.githubusercontent.com/71680981/194913158-5ee0a6ab-784a-4675-b257-54588e4b62ad.png)<br/>
-Extract each file separately into a **Base Files** directory starting with pakchunk0 first and then **pakchunk1 inside the content folder created by pakchunk0**.
+1. Outside of the **AuriHellMod** project directory, create a `/Base Files` directory.  This directory should be treated as **Read Only** and used as a reference to copy and paste files over to your current working mod directory.<br/><br/>
+![base-files-directory](https://user-images.githubusercontent.com/99824748/199831544-cf0830e4-7ca2-4d69-8c32-e1910878fb8d.png)
 
-It is preferred you do not extract inside of the Paks folder itself as this will be messy, use Documents or Desktop inside a Modding Folder, this folder should be treated as **Read Only** and used as a reference to copy paste files over to your current working mod directory.
+1. Inside of **Kai Helios Asset Editor**, select **Extract Pak File**.<br/><br/>
+![image](https://user-images.githubusercontent.com/71680981/194912987-c5d5e367-1d85-4177-9a7a-fd75cbdbff7d.png)
+
+1. Navigate to `/Remnant` install directory for Steam or Epic, respectively, and navigate to `/Remnant/Content/Paks` directory.<br/><br/>
+![image](https://user-images.githubusercontent.com/71680981/194913158-5ee0a6ab-784a-4675-b257-54588e4b62ad.png)
+
+1. In the `Select Pak files` prompt, select the `pakchunk0-WindowsNoEditor.pak`.
+
+1. In the `Select the game folder to package` prompt, select the `/Base Files` directory you created in **Step #1**.
+
+1. Standby while the extraction takes place.  You will know when the process is complete when the terminal window completes as follows below.  Press any key to close the window.<br/><br/>
+![pakchunk0-WindowsNoEditor](https://user-images.githubusercontent.com/99824748/199833953-50727124-ebc2-4f81-ae2d-c3e112d0d74e.png)
+
+1. Follow **Step #2 through #4** to extract the `pakchunk1-WindowsNoEditor.pak` within the `/Base Files/Remnant/Content` directory.
+
+1. Standby while the extraction takes place.  You will know when the process is complete when the terminal window completes as follows below.  Press any key to close the window.<br/><br/>
+![pakchunk1-WindowsNoEditor](https://user-images.githubusercontent.com/99824748/199837067-b511d8f9-0b11-46aa-b31e-5c343750a2e0.png)
+
+**IMPORTANT**: Do not extract these .pak files inside of the `/Paks` directory in your Remnant install folder!  The result will be **highly** unoptimized and messy.
 
 ## Organizing
 For any new Mod "Projects" created the development process should involve recreating the folder pathing to all editted .uasset .uexp, starting at the top level `Remnant` folder, these folders are vital in order to get the mod properly mounted and able to load in the game.
