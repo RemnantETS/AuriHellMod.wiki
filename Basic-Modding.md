@@ -23,10 +23,10 @@ The **Kai Helios Asset Editor** will be used very frequently during modding. For
 1. Standby while the extraction takes place.  You will know when the process is complete when the terminal window completes as follows below.  Press any key to close the window.<br/><br/>
 ![pakchunk0-WindowsNoEditor](https://user-images.githubusercontent.com/99824748/199833953-50727124-ebc2-4f81-ae2d-c3e112d0d74e.png)
 
-1. Follow **Step #2 through #4** to extract the `pakchunk1-WindowsNoEditor.pak` within the `/Base Files/Remnant/Content` directory.
+1. Follow **Step #2 through #5** to extract the `pakchunk1-WindowsNoEditor.pak` within the `/Base Files` directory.
 
 1. Standby while the extraction takes place.  You will know when the process is complete when the terminal window completes as follows below.  Press any key to close the window.<br/><br/>
-![pakchunk1-WindowsNoEditor](https://user-images.githubusercontent.com/99824748/199837067-b511d8f9-0b11-46aa-b31e-5c343750a2e0.png)
+![pakchunk1-WindowsNoEditor](https://user-images.githubusercontent.com/99824748/199843244-470ca41d-4890-40fe-9df4-56175ae86010.png)
 
 **IMPORTANT**: Do not extract these .pak files inside of the `/Paks` directory in your Remnant install folder!  The result will be **highly** unoptimized and messy.
 
